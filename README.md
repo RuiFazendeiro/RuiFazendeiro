@@ -28,6 +28,14 @@ I have built a comprehensive technical portfolio showcasing my engineering backg
 
 ---
 
+## ⚡ Beyond Engineering
+When I'm not writing firmware or optimizing CAD workflows, you can usually find me:
+* 🐾 Spending time with my dog.
+* 🎹 Exploring music production and composition.
+* 🌊 Unwinding by the beach or swimming to keep a sharp and balanced mind.
+
+---
+
 ## 📬 Connect with Me
 * 💼 **[LinkedIn](https://www.linkedin.com/in/rfazendeiro/)**
 * 📩 **[Email](mailto:ruifazendeiro@outlook.pt)**
