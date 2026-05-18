@@ -5,14 +5,14 @@ I specialize in the convergence of industrial hardware, automated electrical sys
 
 ---
 
-## 🚀 Featured Project & Full Portfolio
+## 🚀 Featured Projects & Full Portfolio
 I have built a comprehensive technical portfolio showcasing my engineering background and systems architecture. 
 
 👉 **[Explore my Live Portfolio & Full CV →](https://ruifazendeiro.github.io/)**
 
 ---
 
-## 🛠️ Tech Stack & Core Competencies
+## 🛠️ Tech Stack & Core Skills
 
 * **Automation & Embedded Systems:** C++, Firmware Development (ESP32/STM32), Modbus RS485, Edge Computing, IoT Architecture.
 * **Software & Databases:** Python (Streamlit), SQL, Relational Databases, Git.
@@ -32,7 +32,7 @@ I have built a comprehensive technical portfolio showcasing my engineering backg
 When I'm not writing firmware or optimizing CAD workflows, you can usually find me:
 * 🐾 Spending time with my dog.
 * 🎹 Exploring music production and composition.
-* 🌊 Unwinding by the beach or swimming to keep a sharp and balanced mind.
+* 🌊 Unwinding by the beach or swimming to keep a balanced mind.
 
 ---
 
