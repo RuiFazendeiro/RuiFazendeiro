@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Rui Fazendeiro 👋
 
-<!--
-**RuiFazendeiro/RuiFazendeiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CAD & Systems Developer | Electrical Systems & Software Engineering
+I specialize in the convergence of industrial hardware, automated electrical systems, and software development. Currently pursuing a BSc in Computer Engineering at Universidade Aberta.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Project & Full Portfolio
+I have built a comprehensive technical portfolio showcasing my engineering background and systems architecture. 
+
+👉 **[Explore my Live Portfolio & Full CV →](https://ruifazendeiro.github.io/)**
+
+---
+
+## 🛠️ Tech Stack & Core Competencies
+
+* **Automation & Embedded Systems:** C++, Firmware Development (ESP32/STM32), Modbus RS485, Edge Computing, IoT Architecture.
+* **Software & Databases:** Python (Streamlit), SQL, Relational Databases, Git.
+* **Industrial CAD/ECAD:** AutoCAD, SolidWorks (Parametric Design & Jigs), Revit, CYPE, ArcGIS.
+* **Testing & Quality:** Precision Instrumentation (Agilent, Keysight, Fluke), Environmental Stress Testing, Root-Cause Analysis, Lean (5S).
+
+---
+
+## 💼 Professional Background Brief
+* **Electrotechnical CAD Designer** at Matelfe (Current) — Designing substations and automating engineering metadata with Python/SQL.
+* **Field POS IT Technician** at Verifone — Board-level electronic repairs, diagnostics, and firmware flashing.
+* **Laboratory Electrical Technician & CAD Designer** at Yazaki Europe — Electrical validation and 3D Jigs design in Central R&D.
+
+---
+
+## 📬 Connect with Me
+* 💼 **[LinkedIn](https://www.linkedin.com/in/rfazendeiro/)**
+* 📩 **[Email](mailto:ruifazendeiro@outlook.pt)**
