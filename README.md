@@ -1,4 +1,4 @@
-# Hi, I'm Rui Fazendeiro 👋
+# Hi, I'm Rui 👋
 
 ### CAD & Systems Developer | Electrical Systems & Software Engineering
 I specialize in the convergence of industrial hardware, automated electrical systems, and software development. Currently pursuing a BSc in Computer Engineering at Universidade Aberta.
